@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <div class="sidebar">
+
+        <h1>
+            Dashboard
+        </h1>
+
+        <div class="menu">
+
+            <div class="menu-item active-menu">
+                Authentication
+            </div>
+
+            <div class="menu-item">
+                Security
+            </div>
+
+            <div class="menu-item">
+                Sessions
+            </div>
+
+        </div>
+
+        <a href="/logout"
+           class="logout-btn">
+
+            Logout
+
+        </a>
+
+    </div>
+
+    <div class="main-content">
+
+        <div class="topbar">
+
+            <div>
+
+                <h2>
+                    Welcome, {{ username }}
+                </h2>
+
+                <p>
+                    Secure session active
+                </p>
+
+            </div>
+
+            <div class="status">
+                SECURE
+            </div>
+
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>
+                    Password Security
+                </h3>
+
+                <p>
+                    bcrypt Enabled
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+                    OTP Verification
+                </h3>
+
+                <p>
+                    Active
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+                    Session Protection
+                </h3>
+
+                <p>
+                    Enabled
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
